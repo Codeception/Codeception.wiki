@@ -2,5 +2,5 @@ Here are companies that use Codeception in their work. Please add your own!
 We may decide to post your logo at <http://codeception.com>. Hope you are ok with this )
 
 * <http://2amigos.us/>
-* <http://www.magmadigital.co.uk/>
+* <http://www.magmadigital.co.uk/> [@magma_digital](http://twitter.com/magma_digital)
 * < add here >
