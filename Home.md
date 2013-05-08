@@ -1,1 +1,1 @@
-[Who is using it?](https://github.com/Codeception/Codeception/wiki/Who-is-using-it%3F)
+### [Who is using it?](https://github.com/Codeception/Codeception/wiki/Who-is-using-it%3F)
