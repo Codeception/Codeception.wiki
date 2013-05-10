@@ -1,6 +1,7 @@
 Here are companies that use Codeception in their work. Please add your own!
 We may decide to post your logo at <http://codeception.com>. Hope you are ok with this )
 
+* <http://www.winzest.com> [Winzest is a leading provider of "Digital Learning Solutions"]
 * <http://2amigos.us/>
 * <http://www.magmadigital.co.uk/> [@magma_digital](http://twitter.com/magma_digital)
 * <http://www.aboalarm.de>
