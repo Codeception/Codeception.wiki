@@ -5,3 +5,4 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * <http://2amigos.us/>
 * <http://www.magmadigital.co.uk/> [@magma_digital](http://twitter.com/magma_digital)
 * <http://www.aboalarm.de>
+* <http://timepad.ru>
