@@ -6,4 +6,4 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * <http://www.magmadigital.co.uk/> [@magma_digital](http://twitter.com/magma_digital)
 * <http://www.aboalarm.de>
 * <http://timepad.ru>
-* <http://www.vreasy.com> [Vreasy - Automated Guest Relations and Services Management for Short Term Rentals]
+* (Vreasy - Automated Guest Relations and Services Management for Short Term Rentals)[http://www.vreasy.com]
