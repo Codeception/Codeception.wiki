@@ -8,3 +8,4 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * <http://timepad.ru>
 * [Vreasy - Automated Guest Relations and Services Management for Short Term Rentals](http://www.vreasy.com/)
 * [Nmotion - Makes ordering easy](http://nmotion.dk)
+* [Parax] (http://www.parax.ir)
