@@ -47,7 +47,7 @@ php codecept run unit Codeception\ConfigurationTest.php
 </pre>
 Other tests can be executed in same way.
 
-### 8. Commit your changes
+### 7. Commit your changes
 
 add the files/changes you want to commit to the [staging area](http://gitref.org/basic/#add) with
 <pre>
@@ -55,7 +55,9 @@ git add path/to/my/file.php
 </pre>
 You can use the <code>-p</code> option to select the changes you want to have in your commit.
 
-### 11. Open a [pull request](http://help.github.com/send-pull-requests/) against upstream.
+### 9. Open a [pull request](http://help.github.com/send-pull-requests/) against upstream.
 Go to your repository on github and click "Pull Request", choose your branch on the right and enter some more details in the comment box.
 
 > Note that each pull-request should fix a single change.
+
+Important: Make sure that your pull request is based on the correct branch in Codeception. It should match the branch on which your fix is based. GitHub by default generates a pull request against the default branch of the target repository, regardless of which branch you based your correction on. If it doesn't match then you will need to [edit the request](https://help.github.com/articles/using-pull-requests#changing-the-branch-range-and-destination-repository) and change the _base_ branch.
