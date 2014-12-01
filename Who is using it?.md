@@ -12,3 +12,4 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * [Parax] (http://www.parax.ir)
 * [SEEN App - Track tv shows and movies] (https://seenapp.com) ([Github] (https://github.com/thelfensdrfer/seen))
 * [Depositphotos] (http://depositphotos.com)
+* [dotBlue] (http://www.dotblue.net/)
