@@ -16,3 +16,4 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * [redCOMPONENT] (http://www.redcomponent.com) and [redWEB] (http://www.redweb.dk)
 * [RocketFuel, LLC](http://www.gorocketfuel.com)
 * [HACKmemphis](http://www.HACKmemphis.com)
+* [uhero corp.](http://www.uhero.co.jp)
