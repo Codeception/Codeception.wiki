@@ -17,3 +17,4 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * [RocketFuel, LLC](http://www.gorocketfuel.com)
 * [HACKmemphis](http://www.HACKmemphis.com)
 * [uhero corp.](http://www.uhero.co.jp)
+* [D·Labs](http://dlabs.si/)
