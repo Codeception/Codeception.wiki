@@ -9,7 +9,7 @@ If you have trouble setting up GIT with GitHub in Linux, or are getting errors l
 ### 2. Add the main Codeception repository as an additional git remote called "upstream"
 Change to the directory where you cloned Codeception, normally, "Codeception". Then enter the following command:
 <pre>
-git remote add upstream git://github.com/Codeception/Codeception.git
+git remote add upstream git@github.com/Codeception/Codeception.git
 </pre>
 
 ### 3. Make sure there is an issue created for the thing you are working on.
