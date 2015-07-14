@@ -18,3 +18,4 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * [HACKmemphis](http://www.HACKmemphis.com)
 * [uhero corp.](http://www.uhero.co.jp)
 * [D·Labs](http://dlabs.si/)
+* [Postila.ru](http://postila.ru/)
