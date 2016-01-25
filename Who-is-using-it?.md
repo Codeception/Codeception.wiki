@@ -19,3 +19,5 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * [uhero corp.](http://www.uhero.co.jp)
 * [D·Labs](http://dlabs.si/)
 * [Postila.ru](http://postila.ru/)
+* [Pdffiller](https://pdffiller.com)
+* [Genesis](http://gen.tech/)
