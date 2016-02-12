@@ -4,6 +4,7 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * <http://www.alpinereplay.com> 
 * <http://www.winzest.com> [Winzest is a leading provider of "Digital Learning Solutions"]
 * <http://2amigos.us/>
+* <http://www.popsugar.com/>
 * <http://www.magmadigital.co.uk/> [@magma_digital](http://twitter.com/magma_digital)
 * <http://www.aboalarm.de>
 * <http://timepad.ru>
