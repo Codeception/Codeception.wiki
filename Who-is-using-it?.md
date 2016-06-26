@@ -15,7 +15,6 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * [Depositphotos] (http://depositphotos.com)
 * [dotBlue] (http://www.dotblue.net/)
 * [redCOMPONENT] (http://www.redcomponent.com) and [redWEB] (http://www.redweb.dk)
-* [WHMCS] (http://www.whmcs.com/)
 * [RocketFuel, LLC](http://www.gorocketfuel.com)
 * [HACKmemphis](http://www.HACKmemphis.com)
 * [uhero corp.](http://www.uhero.co.jp)
@@ -27,3 +26,4 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * [Transact Pro](https://www.transactpro.lv/)
 * [ShopSys Framework](http://www.shopsys-framework.com/)
 * [iTrack GPS Tracking](https://www.itrack.bg/)
+* [WHMCS] (http://www.whmcs.com/)
