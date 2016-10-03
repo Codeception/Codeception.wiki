@@ -28,3 +28,5 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * [iTrack GPS Tracking](https://www.itrack.bg/)
 * [WHMCS] (http://www.whmcs.com/)
 * http://aroracomfortechs.com/
+* [Compojoom](https://compojoom.com)
+* [PayBack](https://www.payback.de)
