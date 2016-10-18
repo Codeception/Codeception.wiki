@@ -30,3 +30,4 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * http://aroracomfortechs.com/
 * [Compojoom](https://compojoom.com)
 * [PayBack](https://www.payback.de)
+* [plista GmbH - Native Advertising](https://plista.com)
