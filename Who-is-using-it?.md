@@ -31,4 +31,4 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * [Compojoom](https://compojoom.com)
 * [PayBack](https://www.payback.de)
 * [plista GmbH - Native Advertising](https://plista.com)
-* [Alchemy Systems](https://www.alchemysystems.com)
+* [Alchemy Systems](http://www.alchemysystems.com)
