@@ -29,6 +29,6 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * [WHMCS] (http://www.whmcs.com/)
 * http://aroracomfortechs.com/
 * [Compojoom](https://compojoom.com)
-* [PayBack](https://www.payback.de)
+* [PAYBACK](https://www.payback.de)
 * [plista GmbH - Native Advertising](https://plista.com)
 * [Alchemy Systems](http://www.alchemysystems.com)
