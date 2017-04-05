@@ -1,6 +1,7 @@
 Here are companies that use Codeception in their work. **Please add your own!**
 We may decide to post your logo at <http://codeception.com>. Hope you are ok with this :)
 
+* [Corollarium - Technology ofr data visualization](https://corollarium.com)
 * <http://www.alpinereplay.com> 
 * [Winzest is a leading provider of "Digital Learning Solutions"](http://www.winzest.com)
 * <http://2amigos.us/>
