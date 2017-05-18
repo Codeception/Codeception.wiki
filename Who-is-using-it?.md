@@ -35,3 +35,4 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * [Alchemy Systems](http://www.alchemysystems.com)
 * [Grupo Vaughan](https://grupovaughan.com/)
 * [Bauer XCEL Media](http://bauerxcel.de/)
+* [Lamoda.ru](http://lamoda.ru/)
