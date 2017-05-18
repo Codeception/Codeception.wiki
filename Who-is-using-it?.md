@@ -33,3 +33,4 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * [PAYBACK](https://www.payback.de)
 * [plista GmbH - Native Advertising](https://plista.com)
 * [Alchemy Systems](http://www.alchemysystems.com)
+* [Grupo Vaughan](https://grupovaughan.com/)
