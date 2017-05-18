@@ -34,3 +34,4 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * [plista GmbH - Native Advertising](https://plista.com)
 * [Alchemy Systems](http://www.alchemysystems.com)
 * [Grupo Vaughan](https://grupovaughan.com/)
+* [Bauer XCEL Media](http://bauerxcel.de/)
