@@ -36,3 +36,4 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * [Grupo Vaughan](https://grupovaughan.com/)
 * [Bauer XCEL Media](http://bauerxcel.de/)
 * [Lamoda.ru](http://lamoda.ru/)
+* [Yclas.com](https://yclas.com)
