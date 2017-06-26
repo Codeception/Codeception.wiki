@@ -23,7 +23,7 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * [Postila.ru](http://postila.ru/)
 * [Pdffiller](https://pdffiller.com)
 * [Genesis](http://gen.tech/)
-* [2Performant](http://2performant.com/)
+* [2Performant](https://2performant.com/)
 * [Transact Pro](https://www.transactpro.lv/)
 * [ShopSys Framework](http://www.shopsys-framework.com/)
 * [iTrack GPS Tracking](https://www.itrack.bg/)
