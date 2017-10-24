@@ -37,4 +37,4 @@ We may decide to post your logo at <http://codeception.com>. Hope you are ok wit
 * [Bauer XCEL Media](http://bauerxcel.de/)
 * [Lamoda.ru](http://lamoda.ru/)
 * [Yclas.com - Classifieds Website Platform](https://yclas.com)
-* [tajawal.com - Flights and hotel booking online travel platform](https://www.tajawal.com)
+* [tajawal.com - Flights and hotels booking online travel platform](https://www.tajawal.com)
