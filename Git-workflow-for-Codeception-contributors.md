@@ -1,63 +1,70 @@
-This guide was inspired by Yii framework well-written guide for contributors.
+The contribution rules (target branch, coding standard, tests) are in [CONTRIBUTING.md](https://github.com/Codeception/Codeception/blob/main/CONTRIBUTING.md). This page shows the git commands for the workflow described there.
 
-### 1. [Fork](http://help.github.com/fork-a-repo/) the Codeception repository on github and clone your fork to your development environment
-<pre>
+### 1. Fork and clone the repository
+
+[Fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) the Codeception repository on GitHub, then clone your fork and add the main repository as `upstream` remote:
+
+```sh
 git clone git@github.com:YOUR-GITHUB-USERNAME/Codeception.git
-</pre>
-If you have trouble setting up GIT with GitHub in Linux, or are getting errors like "Permission Denied (publickey)", then you must [setup your GIT installation to work with GitHub](http://help.github.com/linux-set-up-git/)
-
-### 2. Add the main Codeception repository as an additional git remote called "upstream"
-Change to the directory where you cloned Codeception, normally, "Codeception". Then enter the following command:
-<pre>
+cd Codeception
 git remote add upstream git@github.com:Codeception/Codeception.git
-</pre>
+```
 
-### 3. Make sure there is an issue created for the thing you are working on.
+If you get errors like "Permission denied (publickey)", [add an SSH key to your GitHub account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh).
 
-All new features and bug fixes should have an associated issue to provide a single point of reference for discussion and documentation. Take a few minutes to look through the existing issue list for one that matches the contribution you intend to make. If you find one already on the issue list, then please leave a comment on that issue indicating you intend to work on that item. If you do not find an existing issue matching what you intend to work on, please open a new issue for your item. This will allow the team to review your suggestion, and provide appropriate feedback along the way.
+### 2. Check for an issue
 
-> For small changes or documentation issues, you don't need to create an issue, a pull request is enough in this case.
+Bigger changes should have an issue, so they can be discussed before you spend time on them. If there already is one, leave a comment that you are working on it. Small changes and documentation fixes don't need an issue.
 
-### 4. Pull the latest code from the main Codeception branch
-If you already have cloned repo from your github account, then dont forget to pull latest changes from main Codeception repo.
-<pre>
-git pull upstream
-</pre>
-You should start at this point for every new contribution to make sure you are working on the latest code.
+### 3. Update your local `main`
 
-### 5. Create a new branch for your feature based on the current Codeception master branch
+Do this before starting any new work:
 
-Each separate bug fix or change should go in its own branch. For example:
-<pre>
-git checkout -b name-of-your-branch-goes-here
-</pre>
+```sh
+git switch main
+git pull upstream main
+```
 
-### 6. Write code for fixing issue or enh.
-Also if you are familiar with phpunit tests, you can write them and run to be sure that your code works as needed. To run any Codeception tests from folder Codeception/tests you first need to install all composer dependences through [Composer](http://getcomposer.org/), so do this in Codeception directory:
- <pre>
-php composer.phar install
-</pre>
-To run your unit-tests you can do this:
-<pre>
-php codecept run unit
-</pre>
-To run specific unit-test, for example "Codeception\ConfigurationTest.php" do this
-<pre>
-php codecept run unit Codeception\ConfigurationTest.php
-</pre>
-Other tests can be executed in same way.
+### 4. Create a branch
 
-### 7. Commit your changes
+Each bug fix or feature goes into its own branch, based on `main`:
 
-add the files/changes you want to commit to the [staging area](http://gitref.org/basic/#add) with
-<pre>
+```sh
+git switch -c name-of-your-branch
+```
+
+### 5. Make your changes and add tests
+
+See [tests/README.md](https://github.com/Codeception/Codeception/blob/main/tests/README.md) for how to set up and run the tests, either locally or with Docker. Check the code style before committing:
+
+```sh
+composer cs-prod
+composer cs-tests
+```
+
+### 6. Commit your changes
+
+```sh
 git add path/to/my/file.php
-</pre>
-You can use the <code>-p</code> option to select the changes you want to have in your commit.
+git commit
+```
 
-### 9. Open a [pull request](http://help.github.com/send-pull-requests/) against upstream.
-Go to your repository on github and click "Pull Request", choose your branch on the right and enter some more details in the comment box.
+Use `git add -p` to select individual changes for the commit.
 
-> Note that each pull-request should fix a single change.
+### 7. Push the branch and open a pull request
 
-Important: Make sure that your pull request is based on the correct branch in Codeception. It should match the branch on which your fix is based. GitHub by default generates a pull request against the default branch of the target repository, regardless of which branch you based your correction on. If it doesn't match then you will need to [edit the request](https://help.github.com/articles/using-pull-requests#changing-the-branch-range-and-destination-repository) and change the _base_ branch.
+```sh
+git push -u origin name-of-your-branch
+```
+
+Then open a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork) against the `main` branch of Codeception/Codeception. Each pull request should contain a single change.
+
+### 8. Keep your branch up to date
+
+If `main` has moved on and your pull request has conflicts, rebase your branch and force-push it:
+
+```sh
+git fetch upstream
+git rebase upstream/main
+git push --force-with-lease
+```
